@@ -186,3 +186,29 @@ if ('IntersectionObserver' in window) {
 }
 
 toggleBackToTop();
+
+const certificateModal = document.querySelector('#certificate-modal');
+const certificateOpen = document.querySelector('.certificate-open');
+const certificateClose = document.querySelector('.certificate-close');
+
+if (certificateModal instanceof HTMLDialogElement) {
+    if (certificateOpen instanceof HTMLButtonElement) {
+        certificateOpen.addEventListener('click', () => {
+            if (typeof certificateModal.showModal === 'function') {
+                certificateModal.showModal();
+            } else {
+                certificateModal.setAttribute('open', '');
+            }
+        });
+    }
+
+    if (certificateClose instanceof HTMLButtonElement) {
+        certificateClose.addEventListener('click', () => certificateModal.close());
+    }
+
+    certificateModal.addEventListener('click', (event) => {
+        if (event.target === certificateModal) {
+            certificateModal.close();
+        }
+    });
+}

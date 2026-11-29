@@ -18,7 +18,7 @@
         <div class="container header-inner">
             <div class="logo" aria-label="Adebola Web Design home">
                 <img src="./img/logo-removebg-preview.png" alt="Adebola Web Design logo" width="70">
-                <span>Adebola Web Design</span>
+                <span>Adebola Ogunsanya</span>
             </div>
 
             <!-- <nav class="main-nav" aria-label="Main navigation">
@@ -41,7 +41,7 @@
             <div class="hero-bg" aria-hidden="true"></div>
             <div class="container hero-inner">
                 <div class="hero-content reveal">
-                    <p class="eyebrow">UI/UX designer • Frontend developer</p>
+                    <p class="eyebrow">• Frontend developer</p>
                     <h1 id="title">I build fast, beautiful websites that turn visitors into customers.</h1>
                     <p class="subtitle">Responsive websites, SEO-friendly builds, and polished product experiences for brands ready to grow online.</p>
                     <div class="cta-buttons">
@@ -209,10 +209,45 @@
 
         <section class="cta-section" id="cta">
             <div class="container">
-                <h2>Let's build something great together</h2>
-                <p>Ready to take your online presence to the next level? Let's discuss your project.</p>
-                <a class="btn btn-primary" href="https://wa.me/+2349049092401" target="_blank" rel="noopener">Get In Touch</a>
+                <span class="certificate-kicker"><i class="fas fa-award" aria-hidden="true"></i> Credentials</span>
+                <h2>Certificates & Achievements</h2>
+                <p>Explore the qualifications and professional milestones that support my work.</p>
+                <button class="btn btn-primary certificate-open" type="button" aria-haspopup="dialog" aria-controls="certificate-modal">
+                    View Certificates
+                </button>
             </div>
+
+            <dialog class="certificate-modal" id="certificate-modal" aria-labelledby="certificate-modal-title">
+                <div class="certificate-modal-header">
+                    <div>
+                        <span class="certificate-kicker">Portfolio credentials</span>
+                        <h2 id="certificate-modal-title">Certificates</h2>
+                    </div>
+                    <button class="certificate-close" type="button" aria-label="Close certificates">
+                        <i class="fas fa-xmark" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <div class="certificate-grid">
+                    <article class="certificate-card">
+                        <img class="certificate-image" src="./img/photo_2026-11-29_09-18-59.jpg" alt="Syntecxhub Frontend Development internship certificate">
+                        <div>
+                            <span class="certificate-type">Professional Certificate</span>
+                            <h3>Frontend Development</h3>
+                            <p>Completed the Frontend Development internship program at SYNTECXHUB.</p>
+                        </div>
+                    </article>
+
+                    <article class="certificate-card">
+                        <img class="certificate-image" src="./img/photo_2025-10-17_08-56-37.jpg" alt="NIIT diploma in web development certificate">
+                        <div>
+                            <span class="certificate-type">Professional Certificate</span>
+                            <h3>Diploma in Web Development</h3>
+                            <p>Awarded after completing the NIIT web development program.</p>
+                        </div>
+                    </article>
+                </div>
+            </dialog>
         </section>
 
         <section class="contact" id="contact">
